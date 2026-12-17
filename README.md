@@ -18,4 +18,4 @@ MSc in Artificial Intelligence · BSc in Computer Science (Information Systems)
 
 ---
 
- [Email](mailto:yaakoubhadji5@gmail.com)
+[Website](https://badi-portfolio.badi0550.workers.dev/) · [Email](mailto:yaakoubhadji5@gmail.com)
